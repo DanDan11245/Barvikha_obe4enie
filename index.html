@@ -605,13 +605,46 @@
   #foodQuiz .card-img {max-height:200px;}
   .food-source {text-align:center;padding:0 12px 20px;font-size:11px;color:var(--muted);}
   @media (max-width:500px) {
-    .grid {grid-template-columns:minmax(0,1fr);}
-    .search-wrap {min-width:0; flex-basis:100%;}
-    .food-nav .main-tab-btn {font-size:11px;}
-    #foodQuiz {margin:12px;}
-    #foodSearch {font-size:16px;}
+    :root { --master-tabs-height:46px; }
+
+    header {padding:17px 12px 14px;}
+    header h1 {font-size:clamp(22px, 6.25vw, 26px); letter-spacing:1px;}
+    header p {margin-top:7px; font-size:10px; letter-spacing:1.6px;}
+    .master-tabs {height:var(--master-tabs-height);}
+    .master-btn {font-size:13px;}
+    .main-tabs, .food-nav {top:var(--master-tabs-height);}
+    .main-tab-btn, .food-nav .main-tab-btn {
+      padding:10px 11px;
+      font-size:10px;
+      letter-spacing:.35px;
+    }
+
+    .controls {padding:9px 10px; gap:7px;}
+    .search-wrap {min-width:0; max-width:100%; flex-basis:100%;}
+    .search-wrap input {font-size:16px; padding-top:8px; padding-bottom:8px;}
+    .mode-btns {gap:5px;}
+    .mode-btn {padding:7px 9px; font-size:10px; letter-spacing:.25px;}
+    .food-categories {padding:4px 10px; gap:5px;}
+    .filter-btn {padding:5px 9px; font-size:10px; letter-spacing:.4px;}
     #foodArea button {min-height:44px;}
-    #foodGrid .card-img {height:min(210px, 52vw);}
+    .stats {padding:8px; font-size:10px;}
+
+    .grid {grid-template-columns:minmax(0,1fr); padding:10px; gap:8px;}
+    .card {border-radius:12px;}
+    .card-header {padding:12px; gap:9px;}
+    .card-name {font-size:14px; line-height:1.3;}
+    .card-emoji {font-size:22px;}
+    .card-meta {gap:5px; margin-top:5px;}
+    .tag {font-size:9px; letter-spacing:.55px;}
+    .toggle-icon {font-size:15px;}
+    .ingredients-preview {padding:0 12px 10px;}
+    .section {padding:12px;}
+    .food-composition {font-size:13px; line-height:1.6;}
+    .card-img {max-height:186px;}
+    #foodGrid .card-img {height:clamp(140px, 43vw, 186px);}
+    #foodQuiz {margin:10px; padding:12px;}
+    #foodQuiz .card-img {max-height:174px;}
+    #foodQuiz .bq-cocktail-name {font-size:19px;}
   }
 </style>
 </head>
